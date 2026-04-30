@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tongonapgan Business Group Inc</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* LEFT MENU BUTTON */
+#menuBtn{
+  position:fixed;
+  top:10px;
+  left:10px;
+  z-index:9999;
+}
+
+/* RIGHT AUTH */
+.top-auth{
+  position:fixed;
+  top:10px;
+  right:10px;
+  z-index:9999;
+}
+
+.top-auth button{
+  margin-left:5px;
+}
+
+/* CARD STYLE LOGIN/JOIN */
+#loginBox, #joinBox{
+  display:none;
+  position:fixed;
+  top:25%;
+  left:50%;
+  transform:translateX(-50%);
+  width:260px;
+  background:#0b3d91;
+  color:white;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(118, 190, 85, 0.4);
+  text-align:center;
+  z-index:9999;
+}
+
+#loginBox input, #joinBox input, #joinBox select{
+  width:100%;
+  margin:8px 0;
+  padding:10px;
+  border-radius:8px;
+  border:none;
+}
+
+#loginBox button, #joinBox button{
+  margin-top:8px;
+}
+</style>
+</head>
+
+<body>
+
+<button id="menuBtn" onclick="toggleMenu()">☰ Menu</button>
+
+<div class="top-auth">
+<button onclick="openLogin()">Login</button>
+<button onclick="openJoin()">Join</button>
+</div>
+
+<!-- BACKGROUNDS -->
+<div class="globe-bg-large"></div>
+<div class="globe-bg-medium"></div>
+<div class="globe-bg-small"></div>
+
+<header>
+<img src="tongon.png" class="logo">
+<h1>Tongonapgan Business Group Inc</h1>
+<p>Building Opportunities | Growing Communities</p>
+</header>
+
+<nav id="menu">
+<a onclick="showSection('home')">Home</a>
+<a onclick="showSection('about')">About</a>
+<a onclick="showSection('mission')">Mission</a>
+<a onclick="showSection('vision')">Vision</a>
+<a onclick="showSection('products')">Products</a>
+<a onclick="showSection('services')">Services</a>
+<a onclick="showSection('founders')">Founders</a>
+<a onclick="showSection('contact')">Contact</a>
+</nav>
+
+<!-- HOME -->
+<div class="container active" id="home">
+<h2>Welcome</h2>
+<p>Welcome to Tongonapgan Business Group Inc.</p>
+</div>
+
+<!-- ABOUT -->
+<div class="container" id="about">
+<h2><u>About</u></h2><br/>
+<p><strong>Tongonapgan Business Group Inc </strong> <i>a locally registered business group in Papua New 
+Guinea, </i>
+
+<p><i> established on 12 May 2025 under Registration Number</i> <strong>4-139980352.</strong>
+ <p><i>We 
+are proudly based in Telefomin, West Sepik Province, Kuinga and Tabubil, Western Province.</i><br/>
+<br/>
+<p><i>Our organization is dedicated to delivering <strong>agriculture-related services and community </strong></i> 
+<p><i><strong> initiatives that support sustainable livelihoods and economic growth in rural and</strong></i>
+<p><i>semi-urban areas. We work closely with local communities, landowners, and small-scale farmers</i>
+<p><i>to promote productive agriculture, food security, and responsible resource management.</i><br/>
+<br/>
+<p><i>Tongonapgan Business Group Inc is committed to creating positive social and economic impact</i>
+<p><i>by empowering communities through practical services, cooperation, and long-term development</i>
+<p><i>goals. Our focus is not only on business growth, but also on strengthening community wellbeing </i>
+<p><i>and contributing to national development. </i><br/>
+</div>
+
+<!-- MISSION -->
+<div class="container" id="mission">
+<h2><u>Mission</u></h2><br/>
+<p><strong>Our mission is to.</strong></p>
+<ul>
+<li>Provide reliable agricultural services that improve food security and livelihoods for 
+local farmers and landowners. </li>
+<li>Support community development initiatives that strengthen social wellbeing and self
+reliance. </li>
+<li>Work in partnership with communities in Telefomin, Tabubil, and surrounding areas 
+through sustainable and responsible practices.</li>
+<li>Contribute to long-term economic and national development while respecting land, 
+culture, and community values.
+</li>
+</ul>
+
+
+</div>
+
+<!-- VISION -->
+<div class="container" id="vision">
+<h2><u>Vision</u></h2><br/>
+<p><i>Our vision is to build a strong and reliable community-based business group in Papua New </i></p>
+<p><i>Guinea. We aim to promote sustainable agriculture that supports food security and long-term </i></p>
+<p><i>livelihoods. We envision empowered rural communities that actively participate in economic</i></p>
+<p><i>development. We strive to create positive social impact through responsible use of land and </i></p>
+<p><i>natural resources. Our long-term vision is to contribute meaningfully to national growth while</i></p>
+<p><i>preserving community values and unity. </i></p>
+</div>
+
+<!-- PRODUCTS -->
+<div class="container" id="products">
+<h2><u>Products </u></h2><br/>
+<ul>
+<li>Farming Support</li>
+<li>Crop Production</li>
+<li>Community Projects</li>
+</ul>
+</div>
+
+<!-- SERVICES -->
+<div class="container" id="services">
+<h2><u>Products and Services</u> </h2><br/>
+
+<p><i>Tongonapgan Business Group Inc provides a range of products and services focused on </p>
+<p>agriculture development and community support within Papua New Guinea. Our agricultural </p>
+<p>activities include support for small-scale farming, crop production, and promotion of sustainable </p>
+<p>agricultural practices to improve food security and household income.</i><br/>
+  <br/>
+<p>We offer community-based services that support rural development through cooperation with
+<p>landowners, farmers, and local groups. These services include participation in community
+<p>projects, awareness activities related to agriculture, and support initiatives that strengthen self
+<p>reliance and local capacity.<br/>
+  <br/>
+<p><strong>Tongonapgan Business Group Inc also engages in partnerships with stakeholders to deliver 
+<p>practical solutions that encourage responsible land use and long-term economic development.<p>
+  
+  <p> All 
+our products and services are delivered with a strong commitment to sustainability, integrity, and 
+<p>community wellbeing.</strong><br/>
+</div>
+
+<!-- Management and Team -->
+<div class="container" id="Management and Team ">
+  <h2>Management and Team </h2>
+</div>
+</div>
+
+<!-- FOUNDERS -->
+<div class="container" id="founders">
+<h2>Founders</h2>
+<div class="founder-grid">
+<div class="card"><img src="mo.jpg"><h3>Mons Kasahya</h3></div>
+<div class="card"><img src="mik.png"><h3>Mikini Kasahya</h3></div>
+<div class="card"><img src="na.png"><h3>Nathan Disip</h3></div>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div class="container" id="contact">
+<h2>Contact</h2>
+<p>Email: tongonapgan@gmail.com</p>
+<p>Phone: +675 71043156</p>
+</div>
+
+<!-- LOGIN BOX -->
+<div id="loginBox">
+<h3>Login</h3>
+<input id="loginId" placeholder="ID Number">
+<input id="loginPass" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+<button onclick="closeLogin()">Close</button>
+</div>
+
+<!-- JOIN BOX -->
+<div id="joinBox">
+<h3>Join</h3>
+<input placeholder="Full Name">
+<input placeholder="Member Number (333...)">
+
+<select>
+<option>West Sepik</option>
+</select>
+
+<select>
+<option>Telefomin</option>
+<option>Oksapmin East</option>
+<option>Oksapmin West</option>
+</select>
+
+<button onclick="join()">Join</button>
+<button onclick="closeJoin()">Close</button>
+</div>
+
+<footer>
+<p>© 2026 Tongonapgan Business Group Inc</p>
+</footer>
+
+<script>
+// MENU
+function toggleMenu(){
+  const menu=document.getElementById("menu");
+  menu.style.display=menu.style.display==="flex"?"none":"flex";
+}
+
+function showSection(id){
+  document.querySelectorAll(".container").forEach(s=>s.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+  document.getElementById("menu").style.display="none";
+}
+
+// LOGIN (PASSWORD STORED HERE ONLY)
+const ADMIN_ID="33322";
+const ADMIN_PASS="hek0049611";
+
+function login(){
+  let id=document.getElementById("loginId").value;
+  let pass=document.getElementById("loginPass").value;
+
+  if(id===ADMIN_ID && pass===ADMIN_PASS){
+    alert("Login Successful ✔");
+    closeLogin();
+  }else{
+    alert("Invalid Login ❌");
+  }
+}
+
+function openLogin(){document.getElementById("loginBox").style.display="block";}
+function closeLogin(){document.getElementById("loginBox").style.display="none";}
+
+// JOIN (BLOCKED)
+function join(){
+  alert("You are not Authorized to join only members of Tongon ❌");
+  closeJoin();
+}
+
+function openJoin(){document.getElementById("joinBox").style.display="block";}
+function closeJoin(){document.getElementById("joinBox").style.display="none";}
+</script>
+
+</body>
+</html>
